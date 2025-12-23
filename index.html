@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="İzmir Ege Pak Halı Yıkama. Çiğli, Karşıyaka, Menemen ve Foça bölgesinin en kapsamlı temizlik hizmeti. Leke garantili profesyonel yıkama.">
+    <title>Ege Pak Halı Yıkama | Profesyonel Temizlik</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* --- MODERN DEĞİŞKENLER VE AYARLAR --- */
+        :root {
+            --brand-dark: #0f172a; /* Çok koyu lacivert (Premium) */
+            --brand-blue: #0ea5e9; /* Canlı Teknoloji Mavisi */
+            --brand-gold: #f59e0b; /* Altın/Turuncu (Dikkat çekici) */
+            --brand-bg: #f8fafc;   /* Göz yormayan kırık beyaz */
+            --text-dark: #334155;
+            --text-light: #94a3b8;
+            --whatsapp: #25D366;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Open Sans', sans-serif; background-color: var(--brand-bg); color: var(--text-dark); padding-bottom: 70px; overflow-x: hidden; }
+        h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; font-weight: 700; line-height: 1.2; }
+        
+        /* --- HEADER (Navbar) --- */
+        header { 
+            background: rgba(255, 255, 255, 0.95); 
+            backdrop-filter: blur(10px);
+            padding: 15px 5%; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+        }
+        .logo { font-size: 1.6rem; color: var(--brand-dark); letter-spacing: -0.5px; }
+        .logo span { color: var(--brand-blue); }
+        .top-phone { 
+            background: var(--brand-dark); 
+            color: #fff; 
+            padding: 8px 20px; 
+            border-radius: 50px; 
+            font-size: 0.9rem; 
+            font-weight: 600; 
+            text-decoration: none; 
+            display: flex; 
+            align-items: center; 
+            gap: 8px;
+            transition: all 0.3s;
+        }
+        .top-phone:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(15, 23, 42, 0.3); }
+
+        /* --- HERO (Giriş) --- */
+        .hero {
+            position: relative;
+            height: 85vh; /* Ekranı doldursun */
+            min-height: 500px;
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(14, 165, 233, 0.7)), url('https://images.unsplash.com/photo-1558317374-a354d5f6d4da?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            padding: 20px;
+        }
+        .hero-content { max-width: 800px; animation: fadeInUp 1s ease; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 20px; text-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        .hero p { font-size: 1.3rem; margin-bottom: 30px; opacity: 0.9; font-weight: 400; }
+        
+        .hero-btn { 
+            background: var(--brand-gold); 
+            color: var(--brand-dark); 
+            padding: 18px 45px; 
+            font-size: 1.2rem; 
+            font-weight: 700; 
+            border-radius: 50px; 
+            text-decoration: none; 
+            box-shadow: 0 10px 25px rgba(245, 158, 11, 0.4); 
+            transition: 0.3s; 
+            display: inline-block;
+        }
+        .hero-btn:hover { transform: scale(1.05); background: #fff; }
+
+        /* --- BÖLGELER (Kayan Yazı Efekti) --- */
+        .marquee-container { background: var(--brand-blue); color: #fff; padding: 12px 0; overflow: hidden; white-space: nowrap; }
+        .marquee-content { display: inline-block; animation: scroll 20s linear infinite; font-weight: 600; font-size: 1rem; }
+        
+        /* --- KARTLAR (Hizmetler) --- */
+        .section-title { text-align: center; margin: 60px 0 40px; }
+        .section-title h2 { font-size: 2.2rem; color: var(--brand-dark); margin-bottom: 10px; }
+        .section-title span { width: 60px; height: 4px; background: var(--brand-blue); display: block; margin: 0 auto; border-radius: 2px; }
+
+        .services-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+            padding: 0 5%; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+        .service-card { 
+            background: #fff; 
+            padding: 40px 30px; 
+            border-radius: 20px; 
+            text-align: center; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); 
+            transition: 0.3s; 
+            border-bottom: 5px solid transparent;
+        }
+        .service-card:hover { transform: translateY(-10px); border-bottom-color: var(--brand-blue); }
+        .service-icon { 
+            width: 80px; height: 80px; 
+            background: rgba(14, 165, 233, 0.1); 
+            color: var(--brand-blue); 
+            border-radius: 50%; 
+            display: flex; align-items: center; justify-content: center; 
+            font-size: 2rem; margin: 0 auto 20px; 
+        }
+        
+        /* --- NASIL ÇALIŞIR (Adımlar) --- */
+        .steps { background: #fff; padding: 80px 5%; margin-top: 60px; }
+        .step-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; text-align: center; }
+        .step-item { flex: 1; min-width: 250px; max-width: 300px; position: relative; }
+        .step-num { font-size: 4rem; color: rgba(0,0,0,0.03); font-weight: 900; position: absolute; top: -20px; left: 50%; transform: translateX(-50%); }
+        .step-item h3 { margin-top: 20px; color: var(--brand-dark); }
+
+        /* --- FİYAT TABLOSU (Premium Görünüm) --- */
+        .price-card { 
+            background: #fff; 
+            max-width: 700px; 
+            margin: 0 auto 60px; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1); 
+        }
+        .price-header { background: var(--brand-dark); color: #fff; padding: 20px; text-align: center; }
+        .price-item { 
+            display: flex; justify-content: space-between; align-items: center; 
+            padding: 20px 30px; border-bottom: 1px solid #f1f5f9; 
+            font-weight: 600; 
+        }
+        .price-item:last-child { border-bottom: none; }
+        .price-tag { color: var(--brand-blue); font-size: 1.1rem; }
+
+        /* --- MOBİL BUTONLAR --- */
+        .sticky-bar { 
+            position: fixed; bottom: 15px; left: 5%; width: 90%; 
+            background: #fff; padding: 10px; border-radius: 50px; 
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2); 
+            display: flex; gap: 10px; z-index: 9999;
+        }
+        .bar-btn { 
+            flex: 1; border-radius: 40px; 
+            display: flex; align-items: center; justify-content: center; 
+            height: 50px; text-decoration: none; color: #fff; font-weight: 700; font-size: 1rem;
+            transition: 0.2s;
+        }
+        .btn-wp { background: var(--whatsapp); }
+        .btn-call { background: var(--brand-blue); }
+        .bar-btn:active { transform: scale(0.95); }
+
+        /* --- RESPONSIVE AYARLAR --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero p { font-size: 1rem; }
+            .top-phone { display: none; } /* Mobilde üstteki butonu gizle, alttaki var */
+            .logo { font-size: 1.3rem; }
+        }
+
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes scroll { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">EGE<span>PAK</span></div>
+        <a href="tel:+905438108096" class="top-phone">
+            <i class="fas fa-phone"></i> 0543 810 80 96
+        </a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Halılarınız İlk Günkü Gibi Olsun</h1>
+            <p>Çiğli, Karşıyaka, Menemen ve Foça'nın En Kapsamlı Temizlik Hizmeti</p>
+            <a href="https://wa.me/905438108096?text=Merhaba,%20halı%20yıkama%20hakkında%20bilgi%20almak%20istiyorum." class="hero-btn">
+                <i class="fab fa-whatsapp"></i> Hemen Fiyat Al
+            </a>
+        </div>
+    </section>
+
+    <div class="marquee-container">
+        <div class="marquee-content">
+            ★ ÜCRETSİZ SERVİS ★ LEKE GARANTİLİ YIKAMA ★ ÇİĞLİ - KARŞIYAKA - MENEMEN - FOÇA - MAVİŞEHİR HİZMET BÖLGESİ ★ KAPIDA ÖDEME İMKANI &nbsp;&nbsp;&nbsp;&nbsp; 
+             ★ ÜCRETSİZ SERVİS ★ LEKE GARANTİLİ YIKAMA ★ ÇİĞLİ - KARŞIYAKA - MENEMEN - FOÇA - MAVİŞEHİR HİZMET BÖLGESİ ★ KAPIDA ÖDEME İMKANI
+        </div>
+    </div>
+
+    <div class="section-title">
+        <h2>Premium Hizmetler</h2>
+        <span></span>
+    </div>
+
+    <section class="services-grid">
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-magic"></i></div>
+            <h3>Derinlemesine Yıkama</h3>
+            <p>Sadece yüzeyi değil, halının özünü temizleyen 12 fırçalı tam otomatik makineler.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-virus-slash"></i></div>
+            <h3>Antibakteriyel Temizlik</h3>
+            <p>Özel şampuanlarla mayt, bakteri ve alerjenlere %100 son veriyoruz.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-truck-fast"></i></div>
+            <h3>Hızlı Teslimat</h3>
+            <p>Halılarınızı bekletmiyoruz. En geç 3-4 iş günü içerisinde paketli teslimat.</p>
+        </div>
+    </section>
+
+    <section class="steps">
+        <div class="section-title">
+            <h2>Nasıl Çalışıyoruz?</h2>
+            <span></span>
+        </div>
+        <div class="step-container">
+            <div class="step-item">
+                <div class="step-num">01</div>
+                <i class="fas fa-map-marker-alt" style="font-size:3rem; color:var(--brand-blue);"></i>
+                <h3>Adresinizden Alıyoruz</h3>
+                <p>Randevu oluşturun, aracımız kapınıza gelsin.</p>
+            </div>
+            <div class="step-item">
+                <div class="step-num">02</div>
+                <i class="fas fa-soap" style="font-size:3rem; color:var(--brand-blue);"></i>
+                <h3>Özenle Yıkıyoruz</h3>
+                <p>Leke kontrolü ve profesyonel makinede yıkama.</p>
+            </div>
+            <div class="step-item">
+                <div class="step-num">03</div>
+                <i class="fas fa-gift" style="font-size:3rem; color:var(--brand-blue);"></i>
+                <h3>Paketli Teslimat</h3>
+                <p>Parfümlü ve poşetli şekilde teslim ediyoruz.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-title">
+        <h2>2025 Güncel Fiyatlar</h2>
+        <p style="color:#666; font-size:0.9rem;">Kaliteyi uygun fiyata sunuyoruz.</p>
+    </div>
+
+    <div class="price-card">
+        <div class="price-header">YIKAMA HİZMETLERİ</div>
+        <div class="price-item">
+            <span>Makine Halısı (m²)</span>
+            <span class="price-tag">80 ₺</span>
+        </div>
+        <div class="price-item">
+            <span>Shaggy / Yün Halı (m²)</span>
+            <span class="price-tag">Fiyat Sorunuz</span>
+        </div>
+        <div class="price-item">
+            <span>Elyaf Yorgan (Adet)</span>
+            <span class="price-tag">300 ₺</span>
+        </div>
+        <div class="price-item">
+            <span>Battaniye (Çift Kişilik)</span>
+            <span class="price-tag">300 ₺</span>
+        </div>
+        <div class="price-item">
+            <span>Stor Perde (m²)</span>
+            <span class="price-tag">100 ₺</span>
+        </div>
+    </div>
+
+    <footer style="background:var(--brand-dark); color:#fff; text-align:center; padding:40px 20px; margin-bottom:60px;">
+        <div class="logo" style="color:#fff; margin-bottom:20px;">EGE<span>PAK</span></div>
+        <p style="opacity:0.6; font-size:0.9rem;">Çiğli, Karşıyaka, Menemen, Foça, Mavişehir, Ulukent Bölgesinin Lider Halı Yıkama Servisi.</p>
+        <div style="margin-top:20px; font-size:1.5rem;">
+            <i class="fab fa-instagram" style="margin:0 10px;"></i>
+            <i class="fab fa-facebook" style="margin:0 10px;"></i>
+        </div>
+    </footer>
+
+    <div class="sticky-bar">
+        <a href="https://wa.me/905438108096?text=Halı%20yıkama%20fiyatı%20almak%20istiyorum" class="bar-btn btn-wp">
+            <i class="fab fa-whatsapp" style="margin-right:8px;"></i> WhatsApp
+        </a>
+        <a href="tel:+905438108096" class="bar-btn btn-call">
+            <i class="fas fa-phone-alt" style="margin-right:8px;"></i> Hemen Ara
+        </a>
+    </div>
+
+</body>
+</html>
